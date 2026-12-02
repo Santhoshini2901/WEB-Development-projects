@@ -1,0 +1,71 @@
+h2{
+    background-color:pink;
+    height:100px;
+    width:300px;
+}
+div{
+     background-color:green;
+}
+
+
+h1{
+    color:red;
+}
+
+
+.one{
+    color:yellow;
+}
+
+.two{
+    color:green;
+}
+
+#one{
+    color:purple;
+}
+
+
+
+
+.seven{
+    background-color:black;
+    color:white;
+    padding-bottom:20px;
+    margin:20px;
+    border-color:red;
+    border-width:10px;
+    border-style:solid;
+}
+
+.table{
+    background-color:red;
+    height:200px;
+    width:200px;
+    border-color:blue;
+    border-width:20px;
+    border-style:solid;
+}
+
+.bird{
+    background-color:black;
+   color:white;
+   padding:100px;
+   height:300px;
+   width:300px;
+   margin:20px;
+}
+
+
+.book{
+    background-color:black;
+    height:100px;
+    width:100px;
+    border-color:red;
+    border-width:10px;
+    border-style:solid;
+    margin-left:20px;
+    margin-top:40px;
+}
+
+
